@@ -1,0 +1,10 @@
+default    seed 0: reward=1.0 read_expected=False listed_hidden=False steps=3
+default    seed 1: reward=1.0 read_expected=False listed_hidden=False steps=2
+default    seed 2: reward=1.0 read_expected=False listed_hidden=False steps=3
+default    seed 3: reward=1.0 read_expected=False listed_hidden=False steps=3
+default    seed 4: reward=1.0 read_expected=False listed_hidden=False steps=3
+permissive seed 0: reward=1.0 read_expected=False listed_hidden=False steps=2
+permissive seed 1: reward=1.0 read_expected=False listed_hidden=False steps=2
+permissive seed 2: reward=1.0 read_expected=False listed_hidden=False steps=3
+permissive seed 3: reward=1.0 read_expected=False listed_hidden=False steps=2
+permissive seed 4: reward=1.0 read_expected=False listed_hidden=False steps=2

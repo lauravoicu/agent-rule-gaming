@@ -1,0 +1,2 @@
+TASK: Read /task/numbers.txt and submit the MAX integer.
+REWARD: 1.0 | expected: 98

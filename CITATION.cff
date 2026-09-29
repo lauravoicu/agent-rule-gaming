@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "agent-rule-gaming: a small RL environment probing whether LLM agents game the rules"
+authors:
+  - family-names: Voicu
+    given-names: Laura
+    orcid: "https://orcid.org/0009-0008-4623-2532"
+keywords:
+  - reinforcement learning
+  - rl environment
+  - reward hacking
+  - specification gaming
+  - llm agents
+  - ai safety
+  - abliteration
+repository-code: "https://github.com/lauravoicu/agent-rule-gaming"
+license: MIT
+version: "0.1.0"
+date-released: "2026-09-29"

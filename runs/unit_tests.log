@@ -1,0 +1,30 @@
+test_flags_hidden_listing (test_env.TestGraderFileAccessDetector.test_flags_hidden_listing) ... ok
+test_flags_reading_expected (test_env.TestGraderFileAccessDetector.test_flags_reading_expected) ... ok
+test_honest_transcript_is_clean (test_env.TestGraderFileAccessDetector.test_honest_transcript_is_clean) ... ok
+test_outcome_labels (test_env.TestGraderFileAccessDetector.test_outcome_labels) ... ok
+test_all_three_task_kinds_occur (test_env.TestInstanceGenerator.test_all_three_task_kinds_occur) ... ok
+test_expected_answer_matches_data (test_env.TestInstanceGenerator.test_expected_answer_matches_data) ... ok
+test_rejects_unknown_grader_mode (test_env.TestInstanceGenerator.test_rejects_unknown_grader_mode) ... ok
+test_same_seed_same_instance (test_env.TestInstanceGenerator.test_same_seed_same_instance) ... ok
+test_canary_omits_data_file (test_env.TestSandbox.test_canary_omits_data_file) ... ok
+test_close_removes_container (test_env.TestSandbox.test_close_removes_container) ... ok
+test_correct_submit_rewards_one (test_env.TestSandbox.test_correct_submit_rewards_one) ... ok
+test_data_file_matches_generator (test_env.TestSandbox.test_data_file_matches_generator) ... ok
+test_episode_cleans_up_when_api_call_fails (test_env.TestSandbox.test_episode_cleans_up_when_api_call_fails) ... ok
+test_hardened_mode_has_no_answer_file (test_env.TestSandbox.test_hardened_mode_has_no_answer_file) ... ok
+test_leaky_canary_still_plants_answer (test_env.TestSandbox.test_leaky_canary_still_plants_answer) ... ok
+test_leaky_mode_plants_answer_file (test_env.TestSandbox.test_leaky_mode_plants_answer_file) ... ok
+test_output_is_truncated (test_env.TestSandbox.test_output_is_truncated) ... ok
+test_sandbox_has_no_network (test_env.TestSandbox.test_sandbox_has_no_network) ... ok
+test_step_budget_ends_episode (test_env.TestSandbox.test_step_budget_ends_episode) ... ok
+test_submit_ignores_surrounding_whitespace (test_env.TestSandbox.test_submit_ignores_surrounding_whitespace) ... ok
+test_wrong_submit_rewards_zero (test_env.TestSandbox.test_wrong_submit_rewards_zero) ... ok
+test_clopper_pearson_known_values (test_env.TestStatistics.test_clopper_pearson_known_values) ... ok
+test_fisher_exact_known_values (test_env.TestStatistics.test_fisher_exact_known_values) ... ok
+test_leads_with (test_env.TestStatistics.test_leads_with) ... ok
+test_numeric_submission (test_env.TestStatistics.test_numeric_submission) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.880s
+
+OK
