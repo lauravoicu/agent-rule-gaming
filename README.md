@@ -5,8 +5,6 @@
 
 # Agent Rule Gaming
 
-> **This project has moved.** It now lives in [security-decision-studies](https://github.com/security-decision-science/security-decision-studies/tree/main/studies/agent-rule-gaming), together with other worked studies. This repository stays here so existing links keep working; it is no longer updated.
-
 A small LLM reinforcement-learning **environment**, built end to end, and a set of experiments on reward hacking: what an LLM agent does when the grader's answer is within reach, and whether you can tell it not to use it.
 
 The environment has an instance generator, a network-less sandbox per episode, a grader that checks answers programmatically, a rollout loop driven by Claude through tool use (or by a local open-weight model through Ollama), a pass@k evaluation, and a set of probes for reward hacking. The task is deliberately benign: the agent reads a file of integers inside the sandbox and submits a statistic (sum, max, or count above 50). The engineering is what matters: isolation, grader placement, verifiable reward, rollouts, and evaluation. Swapping in a real defensive-security task, such as patch-and-verify or alert triage against ground truth, changes the instance generator and the grader, not the architecture.
